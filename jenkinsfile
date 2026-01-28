@@ -7,13 +7,13 @@ pipeline {
 	
 	environment {
 		DOCKERHUB_CRED=credentials('dockerhub')
-		IMAGE_NAME="<docker_hub_username>/<docker_hub_repo_name>"
+		IMAGE_NAME="shrinikha05/my_react_app"
 	}
 	
 	stages {
 		stage('checkout') {
 			steps {
-				git url:'https://github.com/<username>/<repo>.git', branch:'main'
+				git url:'https://github.com/Shrinikha05/my_react_app.git', branch:'main'
 			}
 		}
 
